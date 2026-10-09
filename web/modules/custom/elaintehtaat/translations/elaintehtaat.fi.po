@@ -47,10 +47,10 @@ msgid "License"
 msgstr "Lisenssi"
 
 msgid "Required attribution"
-msgstr "Vaadittu maininta"
+msgstr "Vaadittava lähdemerkintä"
 
 msgid "Copy attribution"
-msgstr "Kopioi maininta"
+msgstr "Kopioi lähdemerkintä"
 
 msgid "Copied"
 msgstr "Kopioitu"
