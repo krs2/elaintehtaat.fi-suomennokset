@@ -15,7 +15,7 @@ msgid "photo archive"
 msgstr "kuva-arkisto"
 
 msgid "An open image and video archive documenting conditions in animal production. Material is available to journalists, researchers and the public under its license terms."
-msgstr "Avoin kuva- ja videoarkisto eläintuotannon oloista. Toimittajat, tutkijat ja kuka tahansa voivat käyttää aineistoa lisenssiehtojen mukaisesti."
+msgstr "Avoin kuva- ja videoarkisto tuotantoeläinten oloista. Toimittajat, tutkijat ja kaikki muutkin voivat käyttää aineistoa lisenssiehtojen mukaisesti."
 
 msgid "More from this project"
 msgstr "Saman projektin albumit"
@@ -37,7 +37,7 @@ msgstr[0] "@count albumi"
 msgstr[1] "@count albumia"
 
 msgid "Featured"
-msgstr "Esiin nostettua"
+msgstr "Uusimmat kuvat ja videot"
 
 msgid "All images"
 msgstr "Kaikki kuvat"
